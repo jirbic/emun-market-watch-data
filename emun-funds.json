@@ -1,16 +1,131 @@
 {
   "schemaVersion": 1,
   "funds": [
-    {"code": "GPE", "currency": "USD", "history": []},
-    {"code": "GPE", "currency": "CZK", "history": []},
-    {"code": "GPI", "currency": "USD", "history": []},
-    {"code": "GPI", "currency": "CZK", "history": []},
-    {"code": "GPC", "currency": "USD", "history": []},
-    {"code": "GPC", "currency": "CZK", "history": []},
-    {"code": "EGU", "currency": "USD", "history": []},
-    {"code": "EGU", "currency": "CZK", "history": []},
-    {"code": "EFI", "currency": "CZK", "history": []},
-    {"code": "EEI", "currency": "USD", "history": []},
-    {"code": "EEI", "currency": "CZK", "history": []}
+    {
+      "code": "GPE",
+      "currency": "USD",
+      "history": [
+        {
+          "date": "2026-03-31",
+          "nav": 1.2152,
+          "source": "https://emun.cz/fund-reports/EMUN-GPE-Investicni-report-2026-Q1.pdf"
+        }
+      ]
+    },
+    {
+      "code": "GPE",
+      "currency": "CZK",
+      "history": [
+        {
+          "date": "2026-03-31",
+          "nav": 1.1901,
+          "source": "https://emun.cz/fund-reports/EMUN-GPE-Investicni-report-2026-Q1.pdf"
+        }
+      ]
+    },
+    {
+      "code": "GPI",
+      "currency": "USD",
+      "history": [
+        {
+          "date": "2026-03-31",
+          "nav": 1.1,
+          "source": "https://emun.cz/fund-reports/EMUN-GPI-Investicni-report-2026-Q1.pdf"
+        }
+      ]
+    },
+    {
+      "code": "GPI",
+      "currency": "CZK",
+      "history": [
+        {
+          "date": "2026-03-31",
+          "nav": 1.085,
+          "source": "https://emun.cz/fund-reports/EMUN-GPI-Investicni-report-2026-Q1.pdf"
+        }
+      ]
+    },
+    {
+      "code": "GPC",
+      "currency": "USD",
+      "history": [
+        {
+          "date": "2026-09-30",
+          "nav": 1.0903,
+          "source": "https://www.emun.cz/fund-reports/EMUN-GPC-Investicni-report-2026-Q3.pdf"
+        }
+      ]
+    },
+    {
+      "code": "GPC",
+      "currency": "CZK",
+      "history": [
+        {
+          "date": "2026-09-30",
+          "nav": 1.0675,
+          "source": "https://www.emun.cz/fund-reports/EMUN-GPC-Investicni-report-2026-Q3.pdf"
+        }
+      ]
+    },
+    {
+      "code": "EGU",
+      "currency": "USD",
+      "history": [
+        {
+          "date": "2026-09-30",
+          "nav": 1.3687,
+          "source": "https://emun.cz/fund-reports/EMUN-EGU-Factsheet-2026-9.pdf"
+        }
+      ]
+    },
+    {
+      "code": "EGU",
+      "currency": "CZK",
+      "history": [
+        {
+          "date": "2026-09-30",
+          "nav": 1.3765,
+          "source": "https://emun.cz/fund-reports/EMUN-EGU-Factsheet-2026-9.pdf"
+        }
+      ]
+    },
+    {
+      "code": "EFI",
+      "currency": "CZK",
+      "history": [
+        {
+          "date": "2025-12-31",
+          "nav": 1.2498,
+          "source": "https://emun.cz/fund-reports/EFI-investicni-report-2025-12-bez-slozeni.pdf"
+        },
+        {
+          "date": "2026-03-31",
+          "nav": 1.252,
+          "source": "https://www.emun.cz/fund-reports/EFI-investicni-report-2026-03.pdf"
+        }
+      ]
+    },
+    {
+      "code": "EEI",
+      "currency": "USD",
+      "history": [
+        {
+          "date": "2026-06-30",
+          "nav": 2.2969,
+          "source": "https://emun.cz/fund-reports/EMUN-EEI-investicni-report-2Q2026-final.pdf"
+        }
+      ]
+    },
+    {
+      "code": "EEI",
+      "currency": "CZK",
+      "history": [
+        {
+          "date": "2026-06-30",
+          "nav": 1.7884,
+          "source": "https://emun.cz/fund-reports/EMUN-EEI-investicni-report-2Q2026-final.pdf"
+        }
+      ]
+    }
   ]
 }
